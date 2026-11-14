@@ -1,0 +1,24 @@
+﻿variable,variable_type,n_prediction,n_missing,missing_percent,handling_note
+r3agey,numeric,2849,0,0.0,No dataset-wide imputation; impute/encode within training fold only
+ragender,categorical,2849,0,0.0,No dataset-wide imputation; impute/encode within training fold only
+raeducl,categorical,2849,0,0.0,No dataset-wide imputation; impute/encode within training fold only
+r3mstat,categorical,2849,0,0.0,No dataset-wide imputation; impute/encode within training fold only
+r3rural2,categorical,2849,198,6.95,No dataset-wide imputation; impute/encode within training fold only
+r3higov,categorical,2849,0,0.0,No dataset-wide imputation; impute/encode within training fold only
+r3hipriv,categorical,2849,1,0.04,No dataset-wide imputation; impute/encode within training fold only
+r3smokev,categorical,2849,0,0.0,No dataset-wide imputation; impute/encode within training fold only
+r3smoken,categorical,2849,2,0.07,No dataset-wide imputation; impute/encode within training fold only
+r3drinkl,categorical,2849,3,0.11,No dataset-wide imputation; impute/encode within training fold only
+r3vgact_c,numeric,2849,1425,50.02,Investigate survey skips / skip pattern before deciding treatment
+r3mdact_c,numeric,2849,1428,50.12,Investigate survey skips / skip pattern before deciding treatment
+r3ltact_c,numeric,2849,1426,50.05,Investigate survey skips / skip pattern before deciding treatment
+r3mbmi,numeric,2849,14,0.49,No dataset-wide imputation; impute/encode within training fold only
+r3cesd10,numeric,2849,1,0.04,No dataset-wide imputation; impute/encode within training fold only
+r3diabe,categorical,2849,69,2.42,No dataset-wide imputation; impute/encode within training fold only
+r3hearte,categorical,2849,47,1.65,No dataset-wide imputation; impute/encode within training fold only
+r3stroke,categorical,2849,26,0.91,No dataset-wide imputation; impute/encode within training fold only
+r3iadlza,numeric,2849,0,0.0,No dataset-wide imputation; impute/encode within training fold only
+ht_cm2015,categorical,2849,1871,65.67,Missing largely reflects not being asked due to hypertension status; examine structural missingness and consult group before coding
+ht_med2015,categorical,2849,1871,65.67,Missing largely reflects not being asked due to hypertension status; examine structural missingness and consult group before coding
+ht_none2015,categorical,2849,1871,65.67,Missing largely reflects not being asked due to hypertension status; examine structural missingness and consult group before coding
+cog_score_2015,numeric,2849,0,0.0,No dataset-wide imputation; impute/encode within training fold only
