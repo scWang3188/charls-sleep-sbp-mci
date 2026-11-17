@@ -1,0 +1,389 @@
+{
+  "analysis_owner": "Member 4",
+  "model": "GRU",
+  "label_source": "Member 2",
+  "sample": {
+    "people": 2986,
+    "households": 2397,
+    "events": 443,
+    "event_rate": 0.14835900870730073
+  },
+  "pooled_oof_scores": {
+    "n": 2986,
+    "events": 443,
+    "prevalence": 0.14835900870730073,
+    "auroc": 0.7122291174196594,
+    "ap": 0.2915171566537895,
+    "pr_auc_trapezoid": 0.28994694411251964,
+    "brier": 0.11748736770055519,
+    "sensitivity": 0.5959367945823928,
+    "specificity": 0.7046795123869446,
+    "f1": 0.36213991769547327,
+    "tn": 1792,
+    "fp": 751,
+    "fn": 179,
+    "tp": 264
+  },
+  "mean_fold_auroc": 0.7171876973956535,
+  "sd_fold_auroc": 0.028664501303343158,
+  "sample_flow": [
+    {
+      "stage": "candidate_rows",
+      "n": 4205
+    },
+    {
+      "stage": "reference_household_rows_excluded",
+      "n": 829
+    },
+    {
+      "stage": "baseline_impaired_after_reference_exclusion",
+      "n": 390
+    },
+    {
+      "stage": "prediction_rows",
+      "n": 2986
+    },
+    {
+      "stage": "incident_events",
+      "n": 443
+    }
+  ],
+  "age_cutoffs": [
+    {
+      "age_group": "45-49",
+      "age_lower": 45,
+      "age_upper": 49,
+      "n_reference": 80,
+      "mean_2015": 7.0,
+      "sd_2015": 1.9291238911334263,
+      "cutoff": 5.070876108866574
+    },
+    {
+      "age_group": "50-54",
+      "age_lower": 50,
+      "age_upper": 54,
+      "n_reference": 471,
+      "mean_2015": 7.072186836518047,
+      "sd_2015": 1.8745471212265363,
+      "cutoff": 5.197639715291511
+    },
+    {
+      "age_group": "55-59",
+      "age_lower": 55,
+      "age_upper": 59,
+      "n_reference": 410,
+      "mean_2015": 6.860975609756098,
+      "sd_2015": 1.9511614055991129,
+      "cutoff": 4.909814204156985
+    },
+    {
+      "age_group": "60-64",
+      "age_lower": 60,
+      "age_upper": 64,
+      "n_reference": 490,
+      "mean_2015": 6.553061224489796,
+      "sd_2015": 2.177745972744817,
+      "cutoff": 4.375315251744979
+    },
+    {
+      "age_group": "65-69",
+      "age_lower": 65,
+      "age_upper": 69,
+      "n_reference": 367,
+      "mean_2015": 6.7574931880109,
+      "sd_2015": 2.161142744248756,
+      "cutoff": 4.596350443762144
+    },
+    {
+      "age_group": "70-74",
+      "age_lower": 70,
+      "age_upper": 74,
+      "n_reference": 202,
+      "mean_2015": 6.732673267326732,
+      "sd_2015": 2.131923146052607,
+      "cutoff": 4.6007501212741255
+    },
+    {
+      "age_group": "75-79",
+      "age_lower": 75,
+      "age_upper": 79,
+      "n_reference": 116,
+      "mean_2015": 6.129310344827586,
+      "sd_2015": 2.236185309322817,
+      "cutoff": 3.893125035504769
+    },
+    {
+      "age_group": "80-94",
+      "age_lower": 80,
+      "age_upper": 94,
+      "n_reference": 59,
+      "mean_2015": 5.559322033898305,
+      "sd_2015": 2.787108169093958,
+      "cutoff": 2.7722138648043475
+    }
+  ],
+  "calibration_bins": [
+    {
+      "predicted_mean": 0.028680538456500773,
+      "observed_fraction": 0.020066889632107024
+    },
+    {
+      "predicted_mean": 0.05020565442416979,
+      "observed_fraction": 0.043478260869565216
+    },
+    {
+      "predicted_mean": 0.06646251307187864,
+      "observed_fraction": 0.08053691275167785
+    },
+    {
+      "predicted_mean": 0.08361671568458295,
+      "observed_fraction": 0.10367892976588629
+    },
+    {
+      "predicted_mean": 0.10475444421172142,
+      "observed_fraction": 0.12080536912751678
+    },
+    {
+      "predicted_mean": 0.12899511977781022,
+      "observed_fraction": 0.13377926421404682
+    },
+    {
+      "predicted_mean": 0.1608905672727015,
+      "observed_fraction": 0.15771812080536912
+    },
+    {
+      "predicted_mean": 0.2078613030372256,
+      "observed_fraction": 0.22408026755852842
+    },
+    {
+      "predicted_mean": 0.2736823866331337,
+      "observed_fraction": 0.24161073825503357
+    },
+    {
+      "predicted_mean": 0.40557216242404287,
+      "observed_fraction": 0.35785953177257523
+    }
+  ],
+  "selected_settings": [
+    {
+      "outer_fold": 0,
+      "config_id": 2,
+      "hidden": 8,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "balanced": false,
+      "refit_epochs": 35,
+      "threshold": 0.15603233873844147,
+      "inner_mean_auroc": 0.7098730551785289,
+      "pos_weight": 1.0,
+      "seed": 20281113
+    },
+    {
+      "outer_fold": 1,
+      "config_id": 0,
+      "hidden": 8,
+      "dropout": 0.0,
+      "weight_decay": 0.001,
+      "balanced": false,
+      "refit_epochs": 53,
+      "threshold": 0.1369762122631073,
+      "inner_mean_auroc": 0.7122129938406117,
+      "pos_weight": 1.0,
+      "seed": 20281114
+    },
+    {
+      "outer_fold": 2,
+      "config_id": 6,
+      "hidden": 16,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "balanced": false,
+      "refit_epochs": 44,
+      "threshold": 0.13735122978687286,
+      "inner_mean_auroc": 0.7202292775569067,
+      "pos_weight": 1.0,
+      "seed": 20281115
+    },
+    {
+      "outer_fold": 3,
+      "config_id": 2,
+      "hidden": 8,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "balanced": false,
+      "refit_epochs": 61,
+      "threshold": 0.21450182795524597,
+      "inner_mean_auroc": 0.707795278419122,
+      "pos_weight": 1.0,
+      "seed": 20281116
+    },
+    {
+      "outer_fold": 4,
+      "config_id": 2,
+      "hidden": 8,
+      "dropout": 0.2,
+      "weight_decay": 0.001,
+      "balanced": false,
+      "refit_epochs": 65,
+      "threshold": 0.20157460868358612,
+      "inner_mean_auroc": 0.7144209044826488,
+      "pos_weight": 1.0,
+      "seed": 20281117
+    }
+  ],
+  "settings": {
+    "analysis_mode": "member2_labels",
+    "run_profile": "full",
+    "status": "Member 4 GRU - FULL NESTED CV",
+    "model_seed": 20261113,
+    "reference_seed": 20261114,
+    "reference_fraction": 0.2,
+    "reference_rng": "python_random_sample_sorted_original_hhid_strings",
+    "input_sha256": {
+      "CHARLS_SLEEP_SBP_MCI_DATA.csv": "cb4e4cf6eac281922596c8e0732e1291b29473a6e2a5f55f12a01e4ea3fe4127",
+      "reference_pool.csv": "91ad90ef668aa6c5c5ea26e8c196660029fe7bd4a9d86c14212df137c9899d77",
+      "prediction_dataset.csv": "f7a878b10b07d6ddca9b216ae3f2134b3aa5eb9737d6eda425811cf4720c6070",
+      "age_cutoffs.csv": "76046a6b9e7c2364d56fa113f8330f7b3a557a49bfabd74ea95e5f7f6dd09ed6"
+    },
+    "label_signature": "0c8fd27f4b31aa864ee89258f92569c4a7d16f0ab89058d92749cd47269d0098",
+    "fold_source": "generated_here_share_with_other_models",
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "early_stop_training_subfolds": 4,
+    "max_epochs": 150,
+    "patience": 15,
+    "hyperparameters": [
+      {
+        "hidden": 8,
+        "dropout": 0.0,
+        "weight_decay": 0.001,
+        "balanced": false
+      },
+      {
+        "hidden": 8,
+        "dropout": 0.0,
+        "weight_decay": 0.001,
+        "balanced": true
+      },
+      {
+        "hidden": 8,
+        "dropout": 0.2,
+        "weight_decay": 0.001,
+        "balanced": false
+      },
+      {
+        "hidden": 8,
+        "dropout": 0.2,
+        "weight_decay": 0.001,
+        "balanced": true
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.0,
+        "weight_decay": 0.001,
+        "balanced": false
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.0,
+        "weight_decay": 0.001,
+        "balanced": true
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.2,
+        "weight_decay": 0.001,
+        "balanced": false
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.2,
+        "weight_decay": 0.001,
+        "balanced": true
+      }
+    ],
+    "threshold_rule": "selected_inner_oof_max_f1_ties_higher_threshold",
+    "bootstrap_replicates": 2000,
+    "bootstrap_scope": "household resampling; fixed predictions; no refitting",
+    "sequence_columns": [
+      [
+        "sleep2011",
+        "r1systo"
+      ],
+      [
+        "sleep2013",
+        "r2systo"
+      ],
+      [
+        "sleep2015",
+        "r3systo"
+      ]
+    ],
+    "numeric_covariates": [
+      "r3agey",
+      "r3mbmi",
+      "r3cesd10",
+      "r3iadlza",
+      "cog_score_2015"
+    ],
+    "categorical_covariates": [
+      "ragender",
+      "raeducl",
+      "r3mstat",
+      "r3rural2",
+      "r3higov",
+      "r3hipriv",
+      "r3smokev",
+      "r3smoken",
+      "r3drinkl",
+      "r3vgact_c",
+      "r3mdact_c",
+      "r3ltact_c",
+      "r3diabe",
+      "r3hearte",
+      "r3stroke",
+      "ht_cm2015",
+      "ht_med2015",
+      "ht_none2015"
+    ],
+    "bmi_bounds": [
+      10.0,
+      100.0
+    ],
+    "residence_definition": "rural_hukou",
+    "outcome_column": "incident_cognitive_impairment",
+    "internal_same_value_alias": "incident_ci",
+    "age_cutoff_extrapolation": "nearest_endpoint_group_as_in_member2",
+    "input_audit": {
+      "reference_pool_rows": 11137,
+      "reference_pool_households": 7453,
+      "reference_pool_min_age": 48,
+      "visible_duplicate_reference_rows": 69,
+      "sampled_reference_households": 1491,
+      "sampled_reference_rows": 2195,
+      "candidate_rows": 4205,
+      "prediction_rows": 2986,
+      "prediction_households": 2397,
+      "events": 443,
+      "event_rate": 0.14835900870730073,
+      "bmi_set_missing": 6,
+      "age_cutoff_extrapolated_rows": 1,
+      "candidate_scientific_ID_rows": 3016,
+      "candidate_rows_outside_reference_pool": 0
+    },
+    "python": "3.13.18",
+    "versions": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "torch": "2.14.1+cpu",
+      "matplotlib": "3.10.0"
+    },
+    "device": "cpu",
+    "primary_metric": "auroc",
+    "pr_metrics": [
+      "average_precision",
+      "trapezoidal_pr_auc"
+    ]
+  }
+}
