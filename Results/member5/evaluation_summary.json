@@ -1,0 +1,24 @@
+{
+  "participants": 2986,
+  "households": 2397,
+  "events": 443,
+  "prevalence": 0.14835900870730073,
+  "outer_folds": 5,
+  "participant_alignment": "exact (both identifiers, household, outcome and fold)",
+  "households_spanning_multiple_folds": 0,
+  "oof_predictions_per_person_per_model": 1,
+  "label_signature": "0c8fd27f4b31aa864ee89258f92569c4a7d16f0ab89058d92749cd47269d0098",
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20301113,
+  "bootstrap_unit": "household",
+  "confidence_interval": "percentile 95%",
+  "fitted_probabilities_and_thresholds_held_fixed": true,
+  "paired_contrast": "three waves minus 2015",
+  "primary_metric": "auroc",
+  "primary_pr_summary": "average precision (AP)",
+  "source_sha256": {
+    "Results/member3/oof_predictions.csv": "4af72ca28952cd6a08083a7f033c81391960dc63cb0ad9422d67e5388a4faa38",
+    "Member4_GRU/CHARLS_Member4_GRU_results/gru_outer_oof_predictions.csv": "0090acdf0ed24fba9b5a40880cbc8eb99be16cdbac569c1e0781b2f00141a460",
+    "Member4_GRU/CHARLS_Member4_GRU_results/shared_outer_folds.csv": "23f93cf2c9732cfd264e6c422c55cfd1a3f7c032bdc8829196a2660714bab786"
+  }
+}

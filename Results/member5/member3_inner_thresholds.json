@@ -1,0 +1,15 @@
+{
+  "source_sha256": {
+    "code/member3_logit_xgboost.py": "d65c129aa542d39f181014fce6c0366775e4e3dc2c98415d2d943eff57e29b48",
+    "data/prediction_dataset.csv": "f7a878b10b07d6ddca9b216ae3f2134b3aa5eb9737d6eda425811cf4720c6070",
+    "Results/member3/selected_hyperparameters.csv": "e37f2b06d27154721f816f024823f1d6cba0a866db20eb289a74770c0e87a800",
+    "Member4_GRU/CHARLS_Member4_GRU_results/shared_outer_folds.csv": "23f93cf2c9732cfd264e6c422c55cfd1a3f7c032bdc8829196a2660714bab786"
+  },
+  "max_abs_difference": {
+    "auroc": 0.005220859697449565,
+    "brier": 0.0009744536503542983
+  },
+  "threshold_csv_sha256": "ea91ec511fec8356284dcfdfd60eda2a7fd4150f1188d03aff1592808ae5644c",
+  "sklearn": "1.7.2",
+  "xgboost": "3.4.1"
+}
