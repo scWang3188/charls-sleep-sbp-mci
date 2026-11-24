@@ -6,7 +6,7 @@ Adding the 2011 and 2013 sleep and systolic blood pressure measurements to the 2
 
 ## Cohort and shared outer folds
 
-We evaluated 2,986 participants from 2,397 households who were free of study-defined cognitive impairment at baseline. By 2018, 443 participants (14.84%) met the outcome definition. Each of the five models supplied one held-out probability per person. We matched both participant identifiers, household, outcome and outer fold against the shared split. Each household belonged to a single validation fold.
+We evaluated 2,986 participants from 2,397 households who were free of study-defined cognitive impairment at baseline. By 2018, 443 participants (14.84%) met the outcome definition. Each of the five models supplied one held-out probability per person. We matched both participant identifiers, household, outcome and outer fold against the shared split. Each household belonged to a single validation fold. The [participant comparison](../cohort_comparison.md) and [selection flowchart](../Figure1%20participant_flowchart.png) show how this cohort was selected.
 
 | Outer fold | Participants | Households | Events | Event rate |
 | --- | ---: | ---: | ---: | ---: |
@@ -31,6 +31,20 @@ All five models use the same 2015 covariates. The three-wave models add the earl
 | GRU · 3 waves (exploratory) | 0.7122 | 0.2915 | 0.1175 | 0.596 | 0.705 | 0.362 |
 
 [Pooled results and confusion counts](pooled_performance.csv) · [Model-specific 95% intervals](performance_intervals.csv)
+
+## Training and validation AUROC
+
+For each model, we averaged training AUROC and held-out validation AUROC separately across the five outer folds, giving each fold equal weight. The pooled performance table above uses one held-out prediction per participant.
+
+| Model | Mean training AUROC | Mean validation AUROC | Training minus validation |
+| --- | ---: | ---: | ---: |
+| Logistic regression · 2015 | 0.7358 | 0.7171 | 0.0187 |
+| Logistic regression · 3 waves | 0.7349 | 0.7162 | 0.0188 |
+| XGBoost · 2015 | 0.8213 | 0.7173 | 0.1041 |
+| XGBoost · 3 waves | 0.8314 | 0.7193 | 0.1121 |
+| GRU · 3 waves (exploratory) | 0.7550 | 0.7172 | 0.0378 |
+
+Three-wave XGBoost had the largest drop from training to validation (0.8314 to 0.7193). The gap was also visible for 2015-only XGBoost (0.1041), compared with about 0.019 for either logistic regression model. Across all five models, mean validation AUROC ranged from 0.7162 to 0.7193. [Training and validation results](training_validation.csv)
 
 ## Three waves versus 2015 alone
 

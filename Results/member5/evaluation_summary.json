@@ -19,6 +19,8 @@
   "source_sha256": {
     "Results/member3/oof_predictions.csv": "4af72ca28952cd6a08083a7f033c81391960dc63cb0ad9422d67e5388a4faa38",
     "Member4_GRU/CHARLS_Member4_GRU_results/gru_outer_oof_predictions.csv": "0090acdf0ed24fba9b5a40880cbc8eb99be16cdbac569c1e0781b2f00141a460",
-    "Member4_GRU/CHARLS_Member4_GRU_results/shared_outer_folds.csv": "23f93cf2c9732cfd264e6c422c55cfd1a3f7c032bdc8829196a2660714bab786"
+    "Member4_GRU/CHARLS_Member4_GRU_results/shared_outer_folds.csv": "23f93cf2c9732cfd264e6c422c55cfd1a3f7c032bdc8829196a2660714bab786",
+    "Results/member3/fold_metrics.csv": "01045ed29c666467999acc398bf2dcc20f9d128c2f231fbf86cfc40e0c8e18fb",
+    "Member4_GRU/CHARLS_Member4_GRU_results/fold_results.csv": "9c21970e4ed8a487ba5bb1068c7b76c56fcb0cdf3db55143060e4bd70fc4daf0"
   }
 }

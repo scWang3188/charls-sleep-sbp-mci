@@ -1,0 +1,71 @@
+group,group_n,characteristic,level,observed_n,missing_n,mean,sd,n,percent
+Included in prediction,2986,Age in 2011 (years),,2986,0,57.143001,7.7451436,,
+Included in prediction,2986,Age in 2015 (years),,2986,0,61.133624,7.7451381,,
+Included in prediction,2986,Nightly sleep in 2015 (hours),,2986,0,6.4067314,1.7490629,,
+Included in prediction,2986,Systolic blood pressure in 2015 (mmHg),,2986,0,127.36002,19.541975,,
+Included in prediction,2986,Cognitive score in 2015 (0–9),,2986,0,7.5716678,1.2758763,,
+Included in prediction,2986,Sex,Men,2986,0,,,1669,55.894173
+Included in prediction,2986,Sex,Women,2986,0,,,1317,44.105827
+Included in prediction,2986,Education,Less than lower secondary,2986,0,,,2565,85.900871
+Included in prediction,2986,Education,Upper secondary or vocational,2986,0,,,379,12.692565
+Included in prediction,2986,Education,Tertiary,2986,0,,,42,1.406564
+All excluded after study entry,13945,Age in 2011 (years),,13945,0,59.527214,10.106944,,
+All excluded after study entry,13945,Age in 2015 (years),,11031,2914,62.95286,9.5661626,,
+All excluded after study entry,13945,Nightly sleep in 2015 (hours),,10017,3928,6.2756464,2.0783738,,
+All excluded after study entry,13945,Systolic blood pressure in 2015 (mmHg),,8340,5605,128.98682,20.647968,,
+All excluded after study entry,13945,Cognitive score in 2015 (0–9),,8151,5794,6.4266961,2.2448838,,
+All excluded after study entry,13945,Sex,Men,13945,0,,,6599,47.321621
+All excluded after study entry,13945,Sex,Women,13945,0,,,7346,52.678379
+All excluded after study entry,13945,Education,Less than lower secondary,13939,6,,,12283,88.119664
+All excluded after study entry,13945,Education,Upper secondary or vocational,13939,6,,,1353,9.7065787
+All excluded after study entry,13945,Education,Tertiary,13939,6,,,303,2.1737571
+Missing sleep in one or more waves,6132,Age in 2011 (years),,6132,0,60.649706,11.306408,,
+Missing sleep in one or more waves,6132,Age in 2015 (years),,3218,2914,63.758235,10.854621,,
+Missing sleep in one or more waves,6132,Nightly sleep in 2015 (hours),,2204,3928,6.3205309,2.0459234,,
+Missing sleep in one or more waves,6132,Systolic blood pressure in 2015 (mmHg),,2060,4072,130.15462,20.861729,,
+Missing sleep in one or more waves,6132,Cognitive score in 2015 (0–9),,1857,4275,6.6720517,2.1359101,,
+Missing sleep in one or more waves,6132,Sex,Men,6132,0,,,3065,49.983692
+Missing sleep in one or more waves,6132,Sex,Women,6132,0,,,3067,50.016308
+Missing sleep in one or more waves,6132,Education,Less than lower secondary,6126,6,,,5215,85.128959
+Missing sleep in one or more waves,6132,Education,Upper secondary or vocational,6126,6,,,713,11.638916
+Missing sleep in one or more waves,6132,Education,Tertiary,6126,6,,,198,3.2321254
+Missing SBP in one or more waves,4084,Age in 2011 (years),,4084,0,57.726004,8.9008251,,
+Missing SBP in one or more waves,4084,Age in 2015 (years),,4084,0,61.695642,8.9035527,,
+Missing SBP in one or more waves,4084,Nightly sleep in 2015 (hours),,4084,0,6.2794564,2.0158341,,
+Missing SBP in one or more waves,4084,Systolic blood pressure in 2015 (mmHg),,2551,1533,128.64014,20.450588,,
+Missing SBP in one or more waves,4084,Cognitive score in 2015 (0–9),,3500,584,6.8257143,2.0564821,,
+Missing SBP in one or more waves,4084,Sex,Men,4084,0,,,1988,48.677767
+Missing SBP in one or more waves,4084,Sex,Women,4084,0,,,2096,51.322233
+Missing SBP in one or more waves,4084,Education,Less than lower secondary,4084,0,,,3533,86.508325
+Missing SBP in one or more waves,4084,Education,Upper secondary or vocational,4084,0,,,465,11.385896
+Missing SBP in one or more waves,4084,Education,Tertiary,4084,0,,,86,2.1057786
+Missing cognition in 2015 or 2018,2510,Age in 2011 (years),,2510,0,60.811554,9.0731025,,
+Missing cognition in 2015 or 2018,2510,Age in 2015 (years),,2510,0,64.792032,9.0807774,,
+Missing cognition in 2015 or 2018,2510,Nightly sleep in 2015 (hours),,2510,0,6.2141036,2.2731209,,
+Missing cognition in 2015 or 2018,2510,Systolic blood pressure in 2015 (mmHg),,2510,0,129.45538,20.960329,,
+Missing cognition in 2015 or 2018,2510,Cognitive score in 2015 (0–9),,1575,935,5.5860317,2.3965367,,
+Missing cognition in 2015 or 2018,2510,Sex,Men,2510,0,,,974,38.804781
+Missing cognition in 2015 or 2018,2510,Sex,Women,2510,0,,,1536,61.195219
+Missing cognition in 2015 or 2018,2510,Education,Less than lower secondary,2510,0,,,2435,97.011952
+Missing cognition in 2015 or 2018,2510,Education,Upper secondary or vocational,2510,0,,,65,2.5896414
+Missing cognition in 2015 or 2018,2510,Education,Tertiary,2510,0,,,10,0.39840637
+Reference household,829,Age in 2011 (years),,829,0,57.603136,8.0827866,,
+Reference household,829,Age in 2015 (years),,829,0,61.585042,8.0756728,,
+Reference household,829,Nightly sleep in 2015 (hours),,829,0,6.3510253,1.7394789,,
+Reference household,829,Systolic blood pressure in 2015 (mmHg),,829,0,126.48553,19.489586,,
+Reference household,829,Cognitive score in 2015 (0–9),,829,0,7.1616405,1.8165703,,
+Reference household,829,Sex,Men,829,0,,,451,54.402895
+Reference household,829,Sex,Women,829,0,,,378,45.597105
+Reference household,829,Education,Less than lower secondary,829,0,,,726,87.575392
+Reference household,829,Education,Upper secondary or vocational,829,0,,,95,11.45959
+Reference household,829,Education,Tertiary,829,0,,,8,0.96501809
+Impaired at baseline,390,Age in 2011 (years),,390,0,56.564103,8.00159,,
+Impaired at baseline,390,Age in 2015 (years),,390,0,60.54359,8.0042982,,
+Impaired at baseline,390,Nightly sleep in 2015 (hours),,390,0,6.2179487,2.2463763,,
+Impaired at baseline,390,Systolic blood pressure in 2015 (mmHg),,390,0,127.38718,20.657822,,
+Impaired at baseline,390,Cognitive score in 2015 (0–9),,390,0,3.5102564,1.119423,,
+Impaired at baseline,390,Sex,Men,390,0,,,121,31.025641
+Impaired at baseline,390,Sex,Women,390,0,,,269,68.974359
+Impaired at baseline,390,Education,Less than lower secondary,390,0,,,374,95.897436
+Impaired at baseline,390,Education,Upper secondary or vocational,390,0,,,15,3.8461538
+Impaired at baseline,390,Education,Tertiary,390,0,,,1,0.25641026

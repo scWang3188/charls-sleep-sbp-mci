@@ -277,6 +277,34 @@ def bootstrap(frame, predicted, n_boot=N_BOOT, seed=BOOT_SEED):
     )
 
 
+def training_validation(root, per_fold):
+    """Compare apparent training and held-out AUROC, with equal weight for each fold."""
+    tabular = pd.read_csv(root / MEMBER3 / "fold_metrics.csv")
+    gru = pd.read_csv(root / MEMBER4 / "fold_results.csv").assign(model="gru")
+    keys = ["model", "outer_fold"]
+    columns = keys + ["n_validation", "events_validation", "auroc_train_apparent", "auroc_validation"]
+    archived = pd.concat([tabular[columns], gru[columns]], ignore_index=True)
+    check = per_fold[keys + ["participants", "events", "auroc"]].merge(
+        archived, on=keys, how="outer", validate="one_to_one", indicator=True
+    )
+    if (
+        not check["_merge"].eq("both").all()
+        or not check.n_validation.eq(check.participants).all()
+        or not check.events_validation.eq(check.events).all()
+        or not np.allclose(check.auroc_validation, check.auroc, atol=1e-8, rtol=0)
+        or not check.auroc_train_apparent.between(0, 1).all()
+    ):
+        raise ValueError("Training and validation records do not match the five-model fold results.")
+
+    summary = archived.groupby("model").agg(
+        folds=("outer_fold", "nunique"),
+        mean_train_auroc=("auroc_train_apparent", "mean"),
+        mean_validation_auroc=("auroc_validation", "mean"),
+    ).loc[list(MODELS)]
+    summary["train_minus_validation"] = summary.mean_train_auroc - summary.mean_validation_auroc
+    return summary.reset_index()
+
+
 def calibration_bins(frame):
     """Each model forms its own risk deciles; participants with tied scores stay together."""
     parts = []
@@ -350,11 +378,13 @@ def run(root, *, n_boot=N_BOOT, seed=BOOT_SEED, rebuild_thresholds=False):
         ],
         ignore_index=True,
     )
+    training = training_validation(root, per_fold)
     calibration = calibration_bins(frame)
     absolute, paired = bootstrap(frame, predicted, n_boot, seed)
     tables = {
         "fold_audit": folds,
         "fold_performance": per_fold,
+        "training_validation": training,
         "pooled_performance": pooled,
         "performance_intervals": absolute,
         "paired_differences": paired,
@@ -386,7 +416,10 @@ def run(root, *, n_boot=N_BOOT, seed=BOOT_SEED, rebuild_thresholds=False):
         "paired_contrast": "three waves minus 2015",
         "primary_metric": "auroc",
         "primary_pr_summary": "average precision (AP)",
-        "source_sha256": {str(p): content_hash(root / p) for p in (M3_OOF, M4_OOF, REFERENCE)},
+        "source_sha256": {
+            str(p): content_hash(root / p)
+            for p in (M3_OOF, M4_OOF, REFERENCE, MEMBER3 / "fold_metrics.csv", MEMBER4 / "fold_results.csv")
+        },
     }
     (out / "evaluation_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     return tables, summary

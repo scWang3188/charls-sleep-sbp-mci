@@ -1,0 +1,8 @@
+stage,remaining_n,excluded_this_step,reason
+All Harmonized CHARLS respondents,25586,0,
+Interviewed in 2011 at age 45 or older,16931,8655,"No 2011 interview, age under 45 or age missing"
+Sleep reported in all three waves,10799,6132,Missing sleep in one or more waves
+SBP measured in all three waves,6715,4084,Missing SBP in one or more waves
+Cognition recorded in 2015 and 2018,4205,2510,Missing cognition in 2015 or 2018
+Outside the reference households,3376,829,Reference household
+Eligible for prediction,2986,390,Impaired at baseline
