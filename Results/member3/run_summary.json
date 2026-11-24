@@ -1,0 +1,47 @@
+{
+  "analysis_owner": "Member 3",
+  "models": [
+    "logit_2015",
+    "logit_repeated",
+    "xgb_2015",
+    "xgb_repeated"
+  ],
+  "sample": {
+    "n": 2986,
+    "households": 2397,
+    "events": 443,
+    "event_rate": 0.14835900870730073,
+    "bmi_set_missing": 6,
+    "label_signature": "0c8fd27f4b31aa864ee89258f92569c4a7d16f0ab89058d92749cd47269d0098"
+  },
+  "outer_fold_source": "Member4_GRU\\CHARLS_Member4_GRU_results\\shared_outer_folds.csv",
+  "seed": 20261113,
+  "class_weight": null,
+  "tuning": "inner 3-fold household AUROC, Brier as tie break",
+  "pooled_oof": [
+    {
+      "model": "logit_2015",
+      "auroc": 0.7103623544115703,
+      "ap": 0.2956300320306013,
+      "brier": 0.11710955199684345
+    },
+    {
+      "model": "logit_repeated",
+      "auroc": 0.7104085130784369,
+      "ap": 0.29234592905423573,
+      "brier": 0.11741720000826789
+    },
+    {
+      "model": "xgb_2015",
+      "auroc": 0.7140994310944307,
+      "ap": 0.28187409213871467,
+      "brier": 0.11874676500864356
+    },
+    {
+      "model": "xgb_repeated",
+      "auroc": 0.7163274744374191,
+      "ap": 0.28315874212220166,
+      "brier": 0.11840883770660635
+    }
+  ]
+}
